@@ -41,3 +41,5 @@ for line in source.splitlines():
 The decoded command is `systeminfo&&echo=HTB{m4cr0s_st1ll_p0s3_4_s3cur1ty_r1sk}`. The flag follows `echo=`.
 
 If macros run, the workbook invokes the command through `cmd.exe` and attempts an HTTP POST to `hxxp://windowsliveupdater[.]com:8080/news`. The `id` field contains the computer name and domain. The `cmdOutput` field carries the text the macro reads from the clipboard. These findings come from static analysis of the workbook.
+
+![Workbook open handler and its decoded destination and command containing the flag.](images/evidence.png)

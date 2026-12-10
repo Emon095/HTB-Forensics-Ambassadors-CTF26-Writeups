@@ -21,6 +21,8 @@ printf '%s' 'DiEcnCcyM2NoxSPTPM8H+5ZIiNXZOBNomsD+sWuogdg=' | base64 -d | head -c
 
 The resulting key is `0e211c9c2732336368c523d33ccf07fb`. Submitting the investigation answers and this key to the challenge service returns the flag.
 
+![Base64 value from the writeup, decoded bytes, and first 16 bytes used as the encryption key.](images/evidence.png)
+
 ## Artifact
 
 Original supplied archive: [files/challenge.zip](files/challenge.zip). It contains the 1 GiB memory dump in compressed form.

@@ -23,6 +23,8 @@ Output: `HTB{n0_pr0j3ct_1s_s4f3}`
 
 The capture proves the server was compromised. It does not show a completed source-code transfer.
 
+![Captured Bitbucket shell prompt, encoded echo argument, and decoded flag.](images/evidence.png)
+
 ## Artifact
 
 Original supplied archive: [files/challenge.zip](files/challenge.zip)

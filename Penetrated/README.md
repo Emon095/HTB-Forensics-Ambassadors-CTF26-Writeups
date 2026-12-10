@@ -15,6 +15,8 @@ The PCAP records a malicious PHP upload through the wpDiscuz upload endpoint, fo
 
 The attacker exfiltrates the ZIP by encoding its bytes as ICMP echo-request payloads sent to `192.168.127.1`. Reassemble the ICMP data in packet order, then use the password visible in the shell command history, `Im4H4ck3rL0rd`, to extract the PDF. The report contains the flag.
 
+![ICMP packet and byte counts, recovered ZIP member, and flag extracted from the PDF.](images/evidence.png)
+
 ## Artifact
 
 Original supplied archive: [files/challenge.zip](files/challenge.zip)
