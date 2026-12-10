@@ -13,7 +13,7 @@ A public-facing web server was compromised and files were lost. Analyze the traf
 
 The HTTP capture shows the attacker uploaded and invoked `/uploads/webshell.php`. PowerShell ran as `NT AUTHORITY\\IUSR` and read `C:\Documents\Credentials.xlsx`. It XORed the spreadsheet bytes with the account name, compressed the bytes with gzip, Base64-encoded them, wrote the result to a temporary file, then deleted the original spreadsheet.
 
-Reverse those operations to recover the workbook. The XLSX is a ZIP archive. Its `xl/sharedStrings.xml` contains the flag. In Wireshark, find the packet containing `H4sIA`, follow its TCP stream, and save the server-to-client data in Raw format as `stream.bin`. The encoded workbook spans multiple packets.
+Reverse those operations to recover the workbook. The XLSX is a ZIP archive. Its `xl/sharedStrings.xml` contains the flag. In Wireshark, find the packet containing `H4sIA`, follow its TCP stream, and save the client-to-server data in Raw format as `stream.bin`. The encoded workbook spans multiple packets.
 
 ```python
 import base64
