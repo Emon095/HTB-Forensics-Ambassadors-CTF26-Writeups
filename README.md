@@ -1,11 +1,12 @@
 # Hack The Box Forensics Writeups
 
-Four solved Hack The Box forensics challenges, with prompts, solution notes, flags, and the original downloaded challenge archives.
+Five solved Hack The Box forensics challenges, with prompts, solution notes, flags, and the original downloaded challenge archives.
 
 | Challenge | Difficulty | Writeup |
 |---|---|---|
 | Hacket Bucket | Very easy | [Open](Hacket-Bucket/README.md) |
 | Cash Me Ousside | Easy | [Open](Cash-Me-Ousside/README.md) |
+| Information | Easy | [Open](Information/README.md) |
 | Penetrated | Medium | [Open](Penetrated/README.md) |
 | Volatile Windows | Easy | [Open](Volatile-Windows/README.md) |
 
